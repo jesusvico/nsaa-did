@@ -18,7 +18,7 @@
   "dependencies": {
     "@veramo/core": "^5.2.0",
     "@veramo/credential-w3c": "^5.2.0",
-    "@veramo/data-store": "^5.2.0",
+    "@veramo/data-store": "^7.0.0",
     "@veramo/did-manager": "^5.1.2",
     "@veramo/did-provider-ethr": "^5.1.2",
     "@veramo/did-provider-web": "^5.1.2",
